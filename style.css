@@ -1,0 +1,237 @@
+#zoom-logo {
+margin-top: 200px;
+height: 280px;
+width: 620p;
+}
+
+.nav-link {
+    font-size: 25px;
+}
+
+#Home {
+    background-image: url("https://i.natgeofe.com/k/12e65ac5-26fe-4471-ad13-f9e34b803f6c/Sleeping_Tiger-Terrific_KIDS_0722.jpg?");
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -8px;
+}
+
+marquee {
+    background-color: #FFF1FA;
+    font-size: 14px;
+    font-weight: bold;
+    color: red;
+}
+
+div.gallery {
+    margin: 5px;
+    border: 1px solid #ccc;
+    float: left;
+    width: 180px;
+  }
+  
+  div.gallery:hover {
+    border: 1px solid black;
+  }
+  
+  div.gallery img {
+    width: 178px;
+    height: 135px;
+  }
+  
+  div.desc {
+    padding: 15px;
+    text-align: center;
+  }
+
+  #Contribute {
+    margin-bottom: 100px;
+    
+  }
+
+  #Contribute_container {
+    display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+  }
+
+
+  .flip-card {
+    background-color: transparent;
+    width: 300px;
+    height: 300px;
+    border: 0.5px solid rgb(202, 201, 201);
+    justify-content: center;
+    float: none;
+    text-align: center;
+  }
+
+  .flip-card-inner {
+    position: relative;
+    width: 298px;
+    height:298px;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+  }
+
+  .flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .flip-card-front, .flip-card-back {
+    position: absolute;
+    width:298px;
+    height:298px;
+    backface-visibility: hidden;
+  }
+
+  .flip-card-front {
+    background-color: #bbb;
+    color: black;
+  }
+
+  .flip-card-back {
+    color: white;
+    transform: rotateY(180deg);
+  }
+
+.flip-card-back button {
+  border: 0px;
+  border-radius: 4px;
+}
+
+.flip-card-back h1 {
+  font-size: 34.5px;
+}
+
+.flip-card a {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  color: white;
+  font-size: 20px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  min-width: 135px;
+  z-index: 100;
+  background-color: black;
+}
+
+.dropdown-content a {
+  color: whitesmoke;
+  padding: 5px 16px;
+  display: block;
+  font-size: 16px;
+}
+
+.dropdown-content a:hover {
+  background-color: #212122;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.footer {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  background-color: darksalmon;
+  color: white;
+  text-align: center;
+  font-family: cursive;
+  font-size: 10px;
+  height: 15px;
+}
+
+#Endangered_Species a:link,
+h1 a:visited,
+h1 a:hover,
+h1 a:active {
+    color: black;
+    text-decoration: none;
+}
+
+  /* Table layout: each table row contains up to 5 cells (each cell is a species card) */
+  #speciesTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top:12px;
+  }
+  #speciesTable thead { display:none; } /* header not needed visually */
+  #speciesTable tbody tr{
+    display: table-row;
+    vertical-align: top;
+  }
+
+  /* Each TD becomes a card */
+  #speciesTable td{
+    width: 20%; /* 5 columns */
+    vertical-align: top;
+    padding: 12px;
+    box-sizing: border-box;
+    border: none;
+  }
+
+  /* Scope the image styles to only species table */
+#speciesTable img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.sp-card {
+    text-align: center;
+    padding: 10px;
+}
+
+.sp-name {
+    font-weight: 600;
+    margin-top: 8px;
+    font-size: 15px;
+}
+  .sp-sci{
+    font-style:italic;
+    color:var(--muted);
+    font-size:13px;
+  }
+
+  /* Loading & errors */
+  .loader{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    justify-content:center;
+    padding:18px;
+    color:var(--muted);
+  }
+  .spinner{
+    width:18px; height:18px; border-radius:50%;
+    border:3px solid rgba(0,0,0,0.12); border-top-color:var(--accent);
+    animation: spin 1s linear infinite;
+  }
+  @keyframes spin { to{ transform: rotate(360deg); } }
+
+  .note { color:var(--muted); font-size:13px; margin-top:6px; text-align:center; }
+
+  /* Responsive: on small screens show 2 columns */
+  @media (max-width:900px){
+    #speciesTable td{ width:50%; }
+  }
+  @media (max-width:480px){
+    #speciesTable td{ width:100%; display:block; }
+  }
